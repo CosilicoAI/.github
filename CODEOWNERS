@@ -1,0 +1,6 @@
+# Default owners for everything in the repo
+* @maxghenis
+
+# Specific paths can have different owners
+# /cosilico-engine/ @engine-team
+# /cosilico.ai/ @frontend-team
