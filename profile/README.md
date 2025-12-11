@@ -2,7 +2,7 @@
 
 **APIs for AI systems to access encoded law.**
 
-We build Stripe-quality APIs for tax and benefit law. As AI systems increasingly need to reason about legal and financial rules, they need reliable, programmatic access to encoded legislation.
+We build APIs for tax and benefit law. As AI systems increasingly need to reason about legal and financial rules, they need reliable, programmatic access to encoded legislation.
 
 ## What We Build
 
