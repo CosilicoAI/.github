@@ -1,22 +1,28 @@
 # Cosilico
 
-**APIs for AI systems to access encoded law.**
+**Society, in silico.**
 
-We build APIs for tax and benefit law. As AI systems increasingly need to reason about legal and financial rules, they need reliable, programmatic access to encoded legislation.
+Commercial APIs for tax and benefit simulation. Built on [Rules Foundation](https://rules.foundation) open infrastructure.
 
-## What We Build
+## APIs
 
-- **Rules Engine** - Tax and benefit calculations with first-class legal citations
-- **Microdata Infrastructure** - ML-enhanced datasets with imputed attributes
-- **APIs for AI** - Structured access to encoded law for LLMs and agents
+| API | Description |
+|-----|-------------|
+| **Rules** | Calculate taxes and benefits for any household |
+| **Data** | Synthetic populations calibrated to reality |
+| **Scenarios** | Run policy reforms at population scale |
+| **Profile** | Partial household in, complete financial profile out |
+| **Law Archive** | Structured US statute text with historical versions |
 
-## Repositories
+## Data layer
 
-| Repository | Description |
-|------------|-------------|
-| [cosilico.ai](https://github.com/CosilicoAI/cosilico.ai) | Company website |
-| [cosilico-engine](https://github.com/CosilicoAI/cosilico-engine) | Core rules engine |
+| Project | Description |
+|---------|-------------|
+| [microplex](https://github.com/PolicyEngine/microplex) | Microdata synthesis using normalizing flows |
+| [py-statmatch](https://github.com/CosilicoAI/py-statmatch) | Statistical matching and data fusion |
 
-## License
+## Links
 
-Our software is Apache 2.0 licensed.
+- 🌐 [cosilico.ai](https://cosilico.ai)
+- 📧 hello@cosilico.ai
+- 🔧 Powered by [Rules Foundation](https://rules.foundation)
