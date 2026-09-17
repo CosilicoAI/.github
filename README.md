@@ -19,3 +19,7 @@ Organization-wide GitHub configuration for [CosilicoAI](https://github.com/Cosil
 Files in this repo serve as defaults for all repositories in the CosilicoAI organization. Individual repos can override these by including their own versions.
 
 See [GitHub docs on default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
+
+## License
+
+Code in this repository is released under the [MIT License](LICENSE). Original text and figures are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to PolicyEngine. Third-party data and materials keep their own terms.
